@@ -83,6 +83,18 @@ Report merging, SCO program generation and limit recalibration for the Acculogic
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+**🎙️ [Utter](https://github.com/hammadashraf96/utter)** &nbsp;<sub>`public`</sub><br>
+Free push-to-talk dictation: hold a key, speak, and clean text is typed into any app. Whisper runs on-device, with optional Claude polish.
+Windows tray app, Mac menu bar app and an iPhone keyboard.<br>
+<sub>Python · faster-whisper · Swift · WhisperKit · Claude API</sub>
+
+<a href="https://github.com/hammadashraf96/utter"><img src="https://github.com/hammadashraf96/utter/raw/main/docs/screenshots/tray-tooltip.png" alt="Utter's icon next to the Windows clock, with a tooltip listing its shortcuts" width="300"></a>
+
+</td>
+</tr>
 </table>
 
 ---
